@@ -20,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           submodules: recursive
       
       - name: Install Foundry
@@ -52,6 +53,9 @@ jobs:
       
       - name: Run ESLint
         run: cd frontend && npm run lint
+
+
+      - uses: avishak-umd/speck-lint/.github/actions/speck-lint-drift@v1
       
       # Basic contract tests
       - name: Run basic contract tests
