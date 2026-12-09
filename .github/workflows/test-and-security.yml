@@ -59,7 +59,7 @@ jobs:
       - name: Run ESLint
         run: cd frontend && npm run lint
 
-      - uses: avishak-umd/speck-lint/.github/actions/speck-lint-drift@v1.0.1
+      - uses: avishak-umd/speck-lint/.github/actions/speck-lint-drift@main
       
       # Basic contract tests
       - name: Run basic contract tests
