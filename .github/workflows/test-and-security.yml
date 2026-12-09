@@ -9,6 +9,11 @@ name: Test and Security Analysis
 #     branches: [ main, master, develop ]
 #     paths: [ 'contracts/**', 'frontend/**' ]
 
+permissions:
+  contents: read
+  security-events: write   # for SARIF upload
+  pull-requests: write     # for PR comments
+
 # Manual trigger only for now
 on:
   workflow_dispatch:
