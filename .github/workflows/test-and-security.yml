@@ -59,7 +59,7 @@ jobs:
       - name: Run ESLint
         run: cd frontend && npm run lint
 
-      - uses: avishak-umd/speck-lint@v1
+      - uses: avishak-umd/speck-lint@v2
         with:
           mode: both            # audit | drift | both
           fail-on: none         # drift: none | high | any
